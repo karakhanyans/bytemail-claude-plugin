@@ -1,0 +1,34 @@
+{
+  "name": "bytemail",
+  "displayName": "Bytemail",
+  "version": "1.0.1",
+  "description": "Search, read, draft, and tidy every mail account on your Mac through Bytemail's local MCP server. Your mail stays on your Mac.",
+  "author": {
+    "name": "Sergey Karakhanyan",
+    "email": "sergey@bytemailapp.com"
+  },
+  "homepage": "https://bytemailapp.com",
+  "repository": "https://github.com/karakhanyans/bytemail-claude-plugin",
+  "license": "MIT",
+  "logo": ".cursor-plugin/icon.png",
+  "keywords": [
+    "email",
+    "mail",
+    "inbox",
+    "gmail",
+    "icloud",
+    "outlook",
+    "imap",
+    "macos",
+    "bytemail"
+  ],
+  "category": "productivity",
+  "tags": [
+    "email",
+    "mail",
+    "inbox",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

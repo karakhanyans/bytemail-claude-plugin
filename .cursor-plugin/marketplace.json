@@ -1,0 +1,17 @@
+{
+  "name": "bytemail",
+  "owner": {
+    "name": "Sergey Karakhanyan",
+    "email": "sergey@bytemailapp.com"
+  },
+  "metadata": {
+    "description": "Bytemail plugin for Grok Bot and Cursor. Search, read, draft, and tidy every mail account on your Mac through Bytemail's local MCP server."
+  },
+  "plugins": [
+    {
+      "name": "bytemail",
+      "source": ".",
+      "description": "Search, read, draft, and tidy every mail account on your Mac through Bytemail's local MCP server. Your mail stays on your Mac."
+    }
+  ]
+}
