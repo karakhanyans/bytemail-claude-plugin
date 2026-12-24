@@ -5,7 +5,7 @@ description: Triage the user's inbox with Bytemail. Use when the user asks what'
 
 # Bytemail inbox triage
 
-Use the Bytemail MCP server (a local server that runs on the user's Mac). If its tools aren't available, tell the user to check the setup steps in the plugin README instead of guessing.
+Use Bytemail on the user's Mac. If its tools aren't available, tell the user that Bytemail needs to be installed and sharing mail on that Mac, and point them to https://bytemailapp.com/mcp.
 
 ## Steps
 
