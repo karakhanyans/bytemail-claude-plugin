@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "bytemail": {
-      "command": "/Applications/ByteMail.app/Contents/MacOS/ByteMail",
-      "args": ["--mcp"]
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/bytemail-mcp.sh"]
     }
   }
 }

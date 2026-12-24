@@ -1,7 +1,7 @@
 {
   "name": "bytemail",
   "displayName": "Bytemail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search, read, draft, and tidy every mail account on your Mac through Bytemail's local MCP server. Your mail stays on your Mac.",
   "author": {
     "name": "Sergey Karakhanyan",
